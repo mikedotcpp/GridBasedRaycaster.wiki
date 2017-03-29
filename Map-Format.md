@@ -1,1 +1,15 @@
-This document explains the layout of the JSON map files used by GridBasedRaycaster projects. 
+This document explains the layout of the JSON map files used by GridBasedRaycaster (GBR) projects. This map format is text-based and not a complete specification at this time.
+
+# Overview
+The GBR map format uses [Universal Wolfenstein Map Format (UWMF)](http://maniacsvault.net/ecwolf/wiki/Universal_Wolfenstein_Map_Format) as inspiration. It shouldn't be *too* difficult to write a conversion script for those interested in making use of map layouts from UWMF maps. 
+
+Maps are composed of arrays that represent PLANE data. It helps to think of the PLANES as individual layers in a tilemap. Each PLANE has a height component which is interpreted by the engine as it's Y-value in the world. Each number in the PLANE array is an index into the TILES array. TILES represent anything that can be visible in the world: walls, actors, pickups, etc. TILE data can optionally specify the 6 sides of a cube, each with a different texture, and 2 more optional textures that are placed at the center of the TILE spanning North-South or East-West. 
+
+The BEHAVIOR system is a first attempt at giving map-makers the ability to specify how players will interact with the world entities. It is incomplete and considered experimental at this time.
+
+# Notes
+* I find that using Google Sheets for now makes mapping larger areas less challenging. [Tiled](http://www.mapeditor.org/) support is planned.
+* The origin of a map PLANE is considered the lower-right (1,0). 
+* This format is far from final and will change over time. As such you may encounter some annoying inconsistencies.
+
+# Properties
