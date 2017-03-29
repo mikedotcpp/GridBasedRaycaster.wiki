@@ -13,3 +13,16 @@ The BEHAVIOR system is a first attempt at giving map-makers the ability to speci
 * This format is far from final and will change over time. As such you may encounter some annoying inconsistencies.
 
 # Properties
+The following table lists properties that apply to the current map only. Note that you may specify a different width/height but it is strongly recommended to keep map dimensions uniform.
+
+Property | Type | Required/Optional | Description | Version
+---------|------|-------------|-------------|--------
+path | String | Optional | Tells the system what path to load when searching for resources. | 0.9.0
+name | String | Optional | A name for the map, not used by any of the rendering code. | 0.9.0
+tileSize | Integer | **Required** | Specifies the width/height of each rendered tile face. | 0.9.0
+width | Integer | **Required** | The width of the map, in tiles. | 0.9.0
+height | Integer | **Required** | The height of the map, in tiles. | 0.9.0
+spritesheets | Array | **Required** | String names of the spritesheet PNG/PLIST files used (without extension). Assumes the name of the PLIST is the same as the PNG. | 0.9.0
+version | String | **Required** | Identifies what version of the map format is being used. | 0.9.0
+
+# Tiles
