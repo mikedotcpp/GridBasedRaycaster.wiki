@@ -1,0 +1,1 @@
+This document explains the layout of the JSON map files used by GridBasedRaycaster projects. 
