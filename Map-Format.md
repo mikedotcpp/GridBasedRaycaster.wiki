@@ -29,6 +29,25 @@ version | String | **Required** | Identifies what version of the map format is b
 # Tiles
 This array holds TILE objects which are what the GBR uses to construct BLOCKS. As of this writing, it only supports creating cubes in either the sprite-based method or mesh-based method. *Note*: realtime lighting is only compatible with mesh-based blocks. 
 
+## Tile Texture Properties
+
 Property | Type | Required/Optional | Sprite/Mesh | Description | Version
 ---------|------|-------------------|-------------|-------------|--------
-textureNorth | String | Optional | Both | The texture to use for the NORTH face of a cube. | 0.9.0
+textureNorth | String | Optional | Both | The diffuse texture to use for the NORTH face of a cube. | 0.9.0
+normalNorth | String | Optional | **Mesh** | The normal map texture to use for the NORTH face of a cube. | 0.9.0
+textureSouth | String | Optional | Both | The diffuse texture to use for the SOUTH face of a cube. | 0.9.0
+normalSouth | String | Optional | **Mesh** | The normal map texture to use for the SOUTH face of a cube. | 0.9.0
+textureEast | String | Optional | Both | The diffuse texture to use for the EAST face of a cube. | 0.9.0
+normalEast | String | Optional | **Mesh** | The normal map texture to use for the EAST face of a cube. | 0.9.0
+textureWest | String | Optional | Both | The diffuse texture to use for the WEST face of a cube. | 0.9.0
+normalWest | String | Optional | **Mesh** | The normal map texture to use for the WEST face of a cube. | 0.9.0
+textureCeiling | String | Optional | Both | The diffuse texture to use for the TOP face of a cube. | 0.9.0
+normalCeiling | String | Optional | **Mesh** | The normal map texture to use for the TOP face of a cube. | 0.9.0
+textureFloor | String | Optional | Both | The diffuse texture to use for the BOTTOM face of a cube. | 0.9.0
+normalFloor | String | Optional | **Mesh** | The normal map texture to use for the BOTTOM face of a cube. | 0.9.0
+textureCenterSpanNS | String | Optional | **Sprite** | This texture is placed at the center of the cube and spans the NORTH/SOUTH direction. | 0.9.0
+textureCenterSpanEW | String | Optional | **Sprite** | This texture is placed at the center of the cube and spans the EAST/WEST direction. | 0.9.0
+billboardTexture | String | Optional | **Sprite** | Specifies the texture used to create a billboard that is placed in the center of the block. | 0.9.0
+textureAll | String | Optional | Both | Use the same diffuse texture for all 6 sides of a cube. | 0.9.0
+normalAll | String | Optional | **Mesh** | Use the same normal map texture for all 6 sides of a cube. | 0.9.0
+
