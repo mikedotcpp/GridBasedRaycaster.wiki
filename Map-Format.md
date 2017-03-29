@@ -22,7 +22,13 @@ name | String | Optional | A name for the map, not used by any of the rendering 
 tileSize | Integer | **Required** | Specifies the width/height of each rendered tile face. | 0.9.0
 width | Integer | **Required** | The width of the map, in tiles. | 0.9.0
 height | Integer | **Required** | The height of the map, in tiles. | 0.9.0
+useRealtimeLighting | Boolean | **Required** | TRUE=The GBR renders cubes using BatchedMeshes. FALSE=The GBR renders cubes using Sprites. | 0.9.0
 spritesheets | Array | **Required** | String names of the spritesheet PNG/PLIST files used (without extension). Assumes the name of the PLIST is the same as the PNG. | 0.9.0
 version | String | **Required** | Identifies what version of the map format is being used. | 0.9.0
 
 # Tiles
+This array holds TILE objects which are what the GBR uses to construct BLOCKS. As of this writing, it only supports creating cubes in either the sprite-based method or mesh-based method. *Note*: realtime lighting is only compatible with mesh-based blocks. 
+
+Property | Type | Required/Optional | Sprite/Mesh | Description | Version
+---------|------|-------------------|-------------|-------------|--------
+textureNorth | String | Optional | Both | The texture to use for the NORTH face of a cube. | 0.9.0
