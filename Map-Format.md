@@ -9,7 +9,7 @@ The BEHAVIOR system is a first attempt at giving map-makers the ability to speci
 
 # Notes
 * I find that using Google Sheets for now makes mapping larger areas less challenging. [Tiled](http://www.mapeditor.org/) support is planned.
-* The origin of a map PLANE is considered the lower-right (1,0). 
+* The origin of a map PLANE is considered the lower-right (1,0) of the grid space. 
 * This format is far from final and will change over time. As such you may encounter some annoying inconsistencies.
 
 # Properties
