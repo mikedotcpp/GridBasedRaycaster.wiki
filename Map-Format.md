@@ -29,7 +29,6 @@ version | String | **Required** | Identifies what version of the map format is b
 # Tiles
 This array holds TILE objects which are what the GBR uses to construct BLOCKS. As of this writing, it only supports creating cubes in either the sprite-based method or mesh-based method. *Note*: realtime lighting is only compatible with mesh-based blocks. 
 
-## Tile Texture Properties
 
 Property | Type | Required/Optional | Sprite/Mesh | Description | Version
 ---------|------|-------------------|-------------|-------------|--------
@@ -50,4 +49,17 @@ textureCenterSpanEW | String | Optional | **Sprite** | This texture is placed at
 billboardTexture | String | Optional | **Sprite** | Specifies the texture used to create a billboard that is placed in the center of the block. | 0.9.0
 textureAll | String | Optional | Both | Use the same diffuse texture for all 6 sides of a cube. | 0.9.0
 normalAll | String | Optional | **Mesh** | Use the same normal map texture for all 6 sides of a cube. | 0.9.0
+vertexShader | String | Optional | **Mesh** | Specifies the name of the vertex shader to use. | 0.9.0
+fragmentShader | String | Optional | **Mesh** | Specifies the name of the fragment shader to use. | 0.9.0
+tag | Integer | **Required** | Both | An index into the BEHAVIOR array. | 0.9.0
+comment | String | Optional | Both | Ignored by the engine. | 0.9.0
+
+# Planes
+You can think of planes like layers in a tilemap. This is an array of PLANE objects which the GBR uses to generate blocks to be rendered.
+
+Property | Type | Description | Version
+---------|------|-------------|--------
+height | Integer | A parameter that determines the Y-value of this layer when being rendered. | 0.9.0
+map | Array | Represents the map data. Each integer is an index into the TILES array. 0 is reserved for an implicit "empty" tile. | 0.9.0
+comment | String | Ignored by the engine. | 0.9.0
 
