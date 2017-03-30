@@ -74,3 +74,8 @@ y | Integer | Specifies the y-value or height that the player appears in the wor
 z | Integer | Specifies the row of the desired PLANE you would like to place the player. This value is relative from the bottom-right of the PLANE map (origin).
 yaw | Float | The initial rotation, in degrees, about the y-axis of the player's camera. | 0.9.0
 comment | String | Ignored by the engine. | 0.9.0
+
+# Behaviors (Under Development)
+Allow for custom actions to occur when one of two events happens: the player has entered a tile and/or the player has exited a tile. This simple idea can be used to help create a more interactive world. Examples of usage would be for restricting player movement (for walls/objects), picking up items, activating doors, etc.
+
+Note that BEHAVIORS must be added in code in the exact order that they appear in the map file, otherwise your BEHAVIORS will get mapped to unexpected TILES. 
