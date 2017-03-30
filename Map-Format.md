@@ -63,3 +63,14 @@ height | Integer | A parameter that determines the Y-value of this layer when be
 map | Array | Represents the map data. Each integer is an index into the TILES array. 0 is reserved for an implicit "empty" tile. | 0.9.0
 comment | String | Ignored by the engine. | 0.9.0
 
+# Actors (Under Development)
+Any objects that can move and interact with the world and the player. In fact, the player is (so far) the only supported ACTOR at this time. This object is required for every map. Choose a layer height as the player's y-value to place them on that layer. Set the x and z-values according to the row and column of the desired PLANE, remembering to take coordinates from the bottom right of the PLANE map.
+
+Property | Type | Description | Version
+---------|------|-------------|--------
+type | String | Describes the type of Actor being defined. | 0.9.0
+x | Integer | Specifies the column of the desired PLANE you would like to place the player. Value is relative from the bottom-right of the PLANE map (origin). | 0.9.0
+y | Integer | Specifies the y-value or height that the player appears in the world. Most often will copy the HEIGHT parameter from the desired PLANE. | 0.9.0
+z | Integer | Specifies the row of the desired PLANE you would like to place the player. This value is relative from the bottom-right of the PLANE map (origin).
+yaw | Float | The initial rotation, in degrees, about the y-axis of the player's camera. | 0.9.0
+comment | String | Ignored by the engine. | 0.9.0
